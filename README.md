@@ -59,3 +59,7 @@ Most gesture-controlled robots run computer vision and PWM on the same processor
    ```
 
 See [docs/pin_mapping.md](docs/pin_mapping.md) and [docs/safety_and_failure_modes.md](docs/safety_and_failure_modes.md) for wiring and test logs.
+
+## License
+
+This project is licensed under the [MIT License](LICENSE).
